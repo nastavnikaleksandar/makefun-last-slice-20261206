@@ -1,0 +1,9 @@
+# Competition kit and local agent/session artifacts
+kit/
+repo/
+PROMPT.txt
+REVISION_PROMPT.txt
+opencode-run.log
+artifacts/
+__pycache__/
+*.pyc
