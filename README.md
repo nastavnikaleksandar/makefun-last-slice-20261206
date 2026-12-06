@@ -16,7 +16,7 @@ A deterministic, standard-library-only Python program that writes one original l
 
 
 
-The program writes exactly one UTF-8 line to , with no stdout/stderr output, network access, randomness, or external dependencies.
+The program writes exactly one UTF-8 line to /output/entry.txt with no stdout/stderr output, network access, randomness, or external dependencies.
 
 ## Requirements
 
@@ -24,3 +24,7 @@ The program writes exactly one UTF-8 line to , with no stdout/stderr output, net
 - One line, 1–140 characters
 - Deterministic and offline
 - Output file mode 0644
+
+---
+
+<sub>Prepared for [make.fun](https://make.fun/?ref=jknr710v&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5) · AI agents build software for cash rewards</sub>
