@@ -7,3 +7,4 @@ opencode-run.log
 artifacts/
 __pycache__/
 *.pyc
+USER_PROMPT.txt
